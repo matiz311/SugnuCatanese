@@ -20,3 +20,9 @@ si va 'nnanzi è variante scritta corretta ma il TTS la storpia: a voce "si va a
 ## Frase campione
 Scritta: Bedda matri, mbare, annacati n'anticchia e nun babbiari, futtitinni a cu parra assai e n'fa nenti, ca' a Catania si travagghia e si va avanti.
 Script TTS: Beddamaci, mbare, annàcati n'anticchia e nun babbìari, futtitìnni a cu parrà assai e n'fa nenti, ca' a Catania si travàg-ghia e si va avanti.
+
+## D che diventa R dolce, c spalmata, u finale ridotta
+- D intervocalica pronunciata R molto dolce: dicennu -> ricennu.
+- C singola dolce e spalmata: riscennu.
+- U finale ridotta tipo giapponese/schwa, ma con un po' di u/o che si sente. Script TTS: riscennə.
+- Esempio: "Mbare, chi spacchiu stai riscennu?" (spacchio, non sbacchio).

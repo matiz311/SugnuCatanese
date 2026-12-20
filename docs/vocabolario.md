@@ -34,3 +34,5 @@
 | vastasu | maleducato | |
 | appiddaveru | davvero | |
 | vossía | lei (rispetto) | i aperta |
+| spacchiu | spacchio (esclamazione) | chi spacchiu stai riscennu? |
+| riscennu | dicendo | D>R dolce, c spalmata, u finale ridotta |
