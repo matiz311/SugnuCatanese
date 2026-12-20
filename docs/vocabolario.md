@@ -40,3 +40,5 @@
 | ri unni | da dove | ma ri unni kaki ka' si tutta pakkiu |
 | pacchiu | tutta figa, elegante, a posto | ma ri unni kaki ka' si tutta pakkiu |
 | spacchiu | esclamazione tipo "che cazzo" | chi spacchiu stai riscennu? |
+
+Nota: pacchiu (volgare, organo genitale femminile; per estensione bella ragazza, "tutta pacchiu", pacchiuni) e spacchiu (derivato, intercalare catanese tipo "che spacchiu dici/fai", anche eccellenza/spacchioso) sono due cose diverse.
