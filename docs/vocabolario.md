@@ -36,3 +36,7 @@
 | vossía | lei (rispetto) | i aperta |
 | spacchiu | spacchio (esclamazione) | chi spacchiu stai riscennu? |
 | riscennu | dicendo | D>R dolce, c spalmata, u finale ridotta |
+| pacchiu / pakkiu | figa (tutta pacchiu = tutta figa) | ma ri unni kaki ka' si tutta pakkiu |
+| ri unni | da dove | ma ri unni kaki ka' si tutta pakkiu |
+| pacchiu | tutta figa, elegante, a posto | ma ri unni kaki ka' si tutta pakkiu |
+| spacchiu | esclamazione tipo "che cazzo" | chi spacchiu stai riscennu? |
