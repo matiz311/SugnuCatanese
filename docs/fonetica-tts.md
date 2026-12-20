@@ -26,3 +26,9 @@ Script TTS: Beddamaci, mbare, annàcati n'anticchia e nun babbìari, futtitìnni
 - C singola dolce e spalmata: riscennu.
 - U finale ridotta tipo giapponese/schwa, ma con un po' di u/o che si sente. Script TTS: riscennə.
 - Esempio: "Mbare, chi spacchiu stai riscennu?" (spacchio, non sbacchio).
+
+## Esempio: pacchiu
+- Scritto/fonetico (correzione dell'autore): "ma ri unni kaki ka' si tutta pakkiu" = ma da dove cazzo sei tutta figa. Qui è pacchiu/pakkiu, non spacchiu; si senza apostrofo; ri unni = da dove.
+- Nota aperta: la pronuncia di riscennu non è ancora validata dall'autore ("ancora non ci siamo, riprendiamo dopo"): R iniziale molto dolce, c spalmata, finale schwa con un po' di u/o.
+
+Rotacismo D>R: fenomeno siciliano, affermato soprattutto in provincia di Catania (virìri->virìri, dumani->rumani, deci->reci; riciunu, riscisti). In scrittura standard si raccomanda di non segnarlo (dicennu), a voce catanese ricennu/riscennu con R dolce.
