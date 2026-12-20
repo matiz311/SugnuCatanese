@@ -1,0 +1,22 @@
+# Fonetica e TTS
+
+Scrittura corretta in chat; respelling fonetico solo nello script vocale.
+
+## Suoni
+- ḍḍ retroflesso /ɖː/: bedda, picciotti, nuddu.
+- tr/dr retroflessi: matri -> maci, quindi bedda matri -> beddamaci.
+- Vocali finali tendenti a u/i, e aperta. vossía con i aperta.
+- sugnu: n come in gnomo /ɲ/, mai suggiu.
+
+## Il problema gghi
+A Catania gghi è /g/ dura, mai /dʒ/. La sintesi italiana legge la sequenza gghi intera come /dʒ/ perché in italiano non esiste. Soluzione validata: spezzare g-ghia nello script.
+- travagghia -> travàg-ghia, famigghia -> fami-gghia, pigghiai -> pi-gghiai, vogghiu -> vo-gghiu, pigghiati -> pi-gghiati.
+- Niente vocali di aggiramento (travàgguia: la U si sente). La H indurisce e basta.
+
+## Accenti nello script
+annàcati, nun babbìari (i accentata), futtitìnni, parrà, talìa, accussì, vossía. vogghiu senza accento sulla i.
+si va 'nnanzi è variante scritta corretta ma il TTS la storpia: a voce "si va avanti".
+
+## Frase campione
+Scritta: Bedda matri, mbare, annacati n'anticchia e nun babbiari, futtitinni a cu parra assai e n'fa nenti, ca' a Catania si travagghia e si va avanti.
+Script TTS: Beddamaci, mbare, annàcati n'anticchia e nun babbìari, futtitìnni a cu parrà assai e n'fa nenti, ca' a Catania si travàg-ghia e si va avanti.

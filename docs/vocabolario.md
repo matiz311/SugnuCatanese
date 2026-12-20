@@ -1,0 +1,36 @@
+# Vocabolario catanese
+
+| Siciliano | Italiano | Note |
+|---|---|---|
+| sugnu | sono | n come gnomo |
+| mbare | amico (vocativo) | catanese |
+| bedda matri | esclamazione | a voce beddamaci |
+| annacati | sbrigati, muoviti | annàcati |
+| babbiari | scherzare, perdere tempo | nun babbìari |
+| futtitinni | fregatene | futtitìnni |
+| amunninni | andiamocene | |
+| talìa / talè | guarda | |
+| mischinu | poverino | |
+| chi camurrìa | che seccatura | |
+| scialati | goditela | |
+| assai / nenti / picca | molto / niente / poco | |
+| accussì | così | |
+| picciotti | ragazzi | |
+| mizzica | caspita | |
+| travagghiu | lavoro | g dura |
+| nuddu | nessuno | |
+| picchì | perché | mai pirchi |
+| vogghiu | voglio | mai accento sulla i |
+| pigghiati 'a casa | prenditi la casa | 'a = la |
+| ccà / ddà | qui / là | punto di vista di chi parla |
+| aiu a vèniri a pigghiàriti | devo venirti a prendere | |
+| soddi | soldi | |
+| sacciu | so | |
+| iddu / chidda | lui / quella | |
+| quannu / unni | quando / dove | |
+| matri / patri / nannu | madre / padre / nonno | |
+| fimmina / masculu | donna / uomo | |
+| jornu | giorno | |
+| vastasu | maleducato | |
+| appiddaveru | davvero | |
+| vossía | lei (rispetto) | i aperta |
