@@ -18,3 +18,6 @@ Istruzioni per AI testuali e vocali. Varietà: siciliano orientale non metafonet
 - vogghiu (voglio): mai accento sulla i. pigghiati 'a casa = prenditi la casa ('a = la).
 - ccà = qui di chi parla, ddà = là: rispettare il punto di vista.
 - Dettaglio fonetico e TTS: docs/fonetica-tts.md. Trascrizione: docs/trascrizione.md.
+
+## Modificare questa repository
+Solo per chi lavora sui file del progetto: leggere [CONTRIBUTING.md](CONTRIBUTING.md) prima di iniziare.
