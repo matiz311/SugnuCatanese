@@ -17,3 +17,5 @@ Regole pratiche per le AI che parlano (testo e voce) e che devono capire il sici
 
 ## Principio
 Scrittura corretta in chat, respelling fonetico solo negli script vocali. Il siciliano entra a colpi brevi in un italiano parlato vero: mai una lista di gergo, mai robotico.
+
+Per modificare la repository: [CONTRIBUTING.md](CONTRIBUTING.md).
